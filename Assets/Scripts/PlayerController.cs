@@ -5,6 +5,7 @@ public class PlayerController : MonoBehaviour
     private Rigidbody playerRb;
     public float jumpForce = 10f;
     public bool isOnGround = true;
+    public bool gameOver;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -28,5 +29,10 @@ public class PlayerController : MonoBehaviour
         {
             isOnGround = true;
         }
+        else if (collision.gameObject.CompareTag("Obstacle"))
+        {
+            gameOver = true;
+        }
     }
 }
+
