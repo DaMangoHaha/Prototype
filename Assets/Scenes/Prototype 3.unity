@@ -559,7 +559,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 400046, guid: 2af1fa464b69e4c4cb1a408373c7d971, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0
+      value: -0.008
       objectReference: {fileID: 0}
     - target: {fileID: 400046, guid: 2af1fa464b69e4c4cb1a408373c7d971, type: 3}
       propertyPath: m_LocalPosition.z
@@ -659,7 +659,7 @@ Rigidbody:
   m_IsKinematic: 0
   m_Interpolate: 0
   m_Constraints: 122
-  m_CollisionDetection: 0
+  m_CollisionDetection: 2
 --- !u!114 &1231381082
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -672,7 +672,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a1dffa9b0269084bb299adc93db0fac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  jumpForce: 7
+  jumpForce: 8
   isOnGround: 1
   gameOver: 0
 --- !u!1 &1853995610
@@ -704,7 +704,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ce0d067635d87694aa1a5c7dfec47690, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnManager
-  obstaclePrefab: {fileID: 1574251092975243774}
+  obstaclePrefab: {fileID: 5627519560460221990, guid: 0a8ab780c74ab094babe0084805a5cd9, type: 3}
 --- !u!4 &1853995612
 Transform:
   m_ObjectHideFlags: 0
@@ -839,9 +839,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1607892426664200006, guid: 0a8ab780c74ab094babe0084805a5cd9, type: 3}
+      propertyPath: m_CollisionDetection
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5627519560460221990, guid: 0a8ab780c74ab094babe0084805a5cd9, type: 3}
       propertyPath: m_Name
       value: Obstacle
+      objectReference: {fileID: 0}
+    - target: {fileID: 5627519560460221990, guid: 0a8ab780c74ab094babe0084805a5cd9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9203479191976737869, guid: 0a8ab780c74ab094babe0084805a5cd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -888,11 +896,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0a8ab780c74ab094babe0084805a5cd9, type: 3}
---- !u!1 &1574251092975243774 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5627519560460221990, guid: 0a8ab780c74ab094babe0084805a5cd9, type: 3}
-  m_PrefabInstance: {fileID: 1382721965125032235}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
